@@ -2,21 +2,4 @@
 # Asset Inventory
 
 This file contains the fictional company's IT asset inventory.
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-,,,,,,,
-Asset Inventory,,,,,,,
-,,,,,,,
-Asset ID,Asset Name,Asset Type,Department,Assigned Employee,Location,Status,Data Classification
-AST-001,HP Laptop,Laptop,HR,EMP-001,Office,Active,Confidential
-AST-002,Dell Desktop,Desktop,Finance,EMP-002,Office,Active,Confidential
-AST-003,Lenovo Laptop,Laptop,IT,EMP-003,Office,Active,Internal
-AST-004,Samsung Smartphone,Smartphone,Sales,EMP-004,Office,Active,Internal
-AST-005,HP Laptop,Laptop,Marketing,Unassigned,Office,Unknown,Internal
-AST-006,Dell Laptop,Laptop,Operations,EMP-006,Remote,Active,Internal
-AST-007,Network Router,Network Device,IT,IT Department,Server Room,Active,Internal
-AST-008,Network Switch,Network Device,IT,IT Department,Server Room,Active,Internal
-AST-009,External Hard Drive,Storage Device,Finance,Unassigned,Unknown,Missing,Confidential
-AST-010,CCTV Camera,Security Device,Administration,Admin Department,Office,Active,Internal
+
